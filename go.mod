@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/cloudtrust/common-service/v2 v2.23.0
-	github.com/coreos/go-oidc/v3 v3.21.0
+	github.com/coreos/go-oidc/v3 v3.22.0
 	github.com/go-kit/kit v0.13.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/golang/mock v1.6.0
@@ -18,7 +18,7 @@ require (
 )
 
 require (
-	github.com/go-jose/go-jose/v4 v4.1.6 // indirect
+	github.com/go-jose/go-jose/v4 v4.1.8 // indirect
 	github.com/go-kit/log v0.2.1 // indirect
 	github.com/go-logfmt/logfmt v0.6.1 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
